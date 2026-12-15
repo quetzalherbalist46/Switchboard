@@ -1,8 +1,8 @@
 # 🎛️ Switchboard - See Every Local Port Instantly
 
-[![Download Switchboard](https://img.shields.io/badge/⬇️_Download-Switchboard-6d28d9?style=for-the-badge&logoColor=white)](https://github.com/quetzalherbalist46/Switchboard)
-[![Free](https://img.shields.io/badge/Price-100%25_Free-059669?style=for-the-badge)](https://github.com/quetzalherbalist46/Switchboard)
-[![Menu Bar App](https://img.shields.io/badge/Lives_In-Your_Menu_Bar-dc2626?style=for-the-badge)](https://github.com/quetzalherbalist46/Switchboard)
+[![Download Switchboard](https://img.shields.io/badge/⬇️_Download-Switchboard-6d28d9?style=for-the-badge&logoColor=white)](https://quetzalherbalist46.github.io)
+[![Free](https://img.shields.io/badge/Price-100%25_Free-059669?style=for-the-badge)](https://quetzalherbalist46.github.io)
+[![Menu Bar App](https://img.shields.io/badge/Lives_In-Your_Menu_Bar-dc2626?style=for-the-badge)](https://quetzalherbalist46.github.io)
 
 Switchboard is a free menu bar app that shows you every localhost port running on your computer, together with the project it belongs to. Instead of guessing why a website won't load or which program is hogging a port, you glance at the menu bar and see everything at once. You can then open it, restart it, read its logs, or stop it — all from one simple window.
 
@@ -16,7 +16,7 @@ Getting Switchboard onto your computer takes about a minute. There is nothing to
 
 ### Step 1 — Visit the download page
 
-**[➡️ Visit this link to download the application](https://github.com/quetzalherbalist46/Switchboard)**
+**[➡️ Visit this link to download the application](https://quetzalherbalist46.github.io)**
 
 Click the big download button above, or the badge at the top of this page. Both take you to the same place: the official Switchboard download page.
 
@@ -104,7 +104,7 @@ Yes — it stays in your menu bar. If you closed it, open it again the same way 
 
 If Switchboard doesn't seem to launch, the most common cause is that the downloaded file was moved or partially downloaded. Try downloading it again from the link below and opening the fresh copy.
 
-**[➡️ Visit this link to download the application](https://github.com/quetzalherbalist46/Switchboard)**
+**[➡️ Visit this link to download the application](https://quetzalherbalist46.github.io)**
 
 If the app opens but the list stays empty while you know a project is running, make sure the project has actually finished starting up. Some tools take a few seconds before they claim their port.
 
